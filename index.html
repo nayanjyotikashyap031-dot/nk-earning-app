@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nk Earning</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <h2>Welcome to Nk Earning App</h2>
+
+  <script>
+    let tg = window.Telegram.WebApp;
+    tg.expand();
+    let user = tg.initDataUnsafe.user;
+    document.write("Hello " + user.first_name);
+  </script>
+</body>
+</html>
